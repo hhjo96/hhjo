@@ -4,5 +4,5 @@
 
 ### Get in Touch
 
-[![Tech Blog Badge](http://img.shields.io/badge/Medium-000000?style=flat-square&logo=medium&link=https://zzsza.github.io/)][(여러분들 블로그 주소)](https://velog.io/@qnpfrqnpfr96/posts)
+[![Tech Blog Badge](http://img.shields.io/badge/Medium-000000?style=flat-square&logo=medium&link=https://zzsza.github.io/)][(https://velog.io/@qnpfrqnpfr96/posts)](https://velog.io/@qnpfrqnpfr96/posts)
 
